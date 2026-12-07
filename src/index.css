@@ -1,0 +1,28 @@
+:root {
+  font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #3e2723;
+  background-color: #fdf8eb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #dff5ff 0%, #f4fae6 38%, #e4f3c8 100%);
+  color: #3e2723;
+  overflow-x: hidden;
+}
+
+button,
+input {
+  font-family: inherit;
+}
